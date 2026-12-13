@@ -1,4 +1,4 @@
-# DevOps Practice Repository
+\# DevOps Practice Repository
 
 Welcome to my DevOps Practice Repository!
 
@@ -70,4 +70,12 @@ Real-world DevOps projects and implementation details will be added as I progres
 
 Mrutyunjay
 
-**Goal:** Continuous learning and hands-on DevOps practice.
+**Goal:** 
+
+## Professional Profile
+
+IT professional with 3 years of experience in Application Support, along with hands-on practice in DevOps and Cloud technologies.
+
+Experienced in Linux, SQL, application monitoring, incident management, and production support. Currently expanding technical expertise in AWS, Git, GitHub, Jenkins, Docker, Kubernetes, Terraform, Python, and Shell Scripting through practical projects and implementation.
+
+**Career Objective:** Seeking opportunities in Application Support, DevOps, and Cloud Engineering where I can leverage my support experience and DevOps skills to contribute to automation, infrastructure management, and reliable application delivery.
