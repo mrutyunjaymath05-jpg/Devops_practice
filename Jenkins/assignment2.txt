@@ -1,0 +1,5 @@
+Assignment 2 - Jenkins Automation
+Project: DevOps Practice
+Branch: master
+Objective: Testing automatic Jenkins builds using GitHub Poll SCM.
+Status: In Progress
